@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T04:47:22+00:00",
- "count": 99,
+ "updated": "2026-12-04T05:49:28+00:00",
+ "count": 100,
  "sources": {
   "ashby:airwallex": 5,
   "ashby:ajax": 0,
@@ -42,7 +42,7 @@
   "ashby:playson": 1,
   "ashby:pleo": 0,
   "ashby:posthog": 0,
-  "ashby:preply": 0,
+  "ashby:preply": 1,
   "ashby:qonto": 0,
   "ashby:ramp": 0,
   "ashby:rohlik": 4,
@@ -87,7 +87,7 @@
   "greenhouse:gocardless": 0,
   "greenhouse:grafanalabs": 0,
   "greenhouse:gusto": 0,
-  "greenhouse:hellofresh": 27,
+  "greenhouse:hellofresh": 26,
   "greenhouse:intercom": 0,
   "greenhouse:jetbrains": 0,
   "greenhouse:lokalise": 0,
@@ -100,7 +100,7 @@
   "greenhouse:n26": 0,
   "greenhouse:nebius": 1,
   "greenhouse:netlify": 0,
-  "greenhouse:nix": 3,
+  "greenhouse:nix": 5,
   "greenhouse:nordeus": 0,
   "greenhouse:okta": 14,
   "greenhouse:pandadoc": 0,
@@ -142,7 +142,7 @@
   "lever:xsolla": 4,
   "smartrecruiters:bankofgeorgia": 0,
   "smartrecruiters:canva": 0,
-  "smartrecruiters:cdprojektred": 10,
+  "smartrecruiters:cdprojektred": 9,
   "smartrecruiters:cleverbridge": 0,
   "smartrecruiters:deliveryhero": 2,
   "smartrecruiters:endava": 10,
@@ -157,14 +157,33 @@
   "smartrecruiters:wise": 4,
   "smartrecruiters:yassir": 0,
   "arbeitnow": 1500,
-  "remotive": 16,
+  "remotive": 15,
   "remoteok": 100,
-  "himalayas": 227,
-  "jobicy": 116,
+  "himalayas": 229,
+  "jobicy": 106,
   "weworkremotely": 100,
-  "telegram": 28
+  "telegram": 29
  },
  "jobs": [
+  {
+   "source": "Himalayas",
+   "company": "payabl.",
+   "title": "QA Engineer (Fin DB)",
+   "location": "Poland, Portugal",
+   "remote": true,
+   "url": "https://himalayas.app/companies/payabl/jobs/qa-engineer-fin-db?utm_source=api",
+   "posted": "2026-11-27T16:58:36+00:00",
+   "description": "payabl. empowers businesses to grow through payments innovation and banking services. Our ambition is to expand our strong portfolio of global financial services we provide to businesses and make them all available in one place on our platform we call payabl. one. As a licensed financial company with principal membership with card schemes, we specialize in global payments and providing businesses with multi-currency accounts. The role is about: As a QA Engineer – FinDB , you will help ensure the quality, stability, and reliability of our financial data and payment-related systems. You will wor",
+   "tags": [
+    "manual в описании",
+    "remote Европа",
+    "релокация"
+   ],
+   "id": "be98959be9a6",
+   "first_seen": "2026-12-04T05:49:28+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
+   "active": true
+  },
   {
    "source": "SmartRecruiters",
    "company": "CD PROJEKT RED",
@@ -179,7 +198,7 @@
    ],
    "id": "2541eb6f618e",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -196,7 +215,7 @@
    ],
    "id": "5505345f8201",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -213,7 +232,7 @@
    ],
    "id": "589a33a555b0",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -232,7 +251,7 @@
    "id": "2282bdac42bf",
    "first_seen": "2026-12-01T23:39:46+00:00",
    "last_seen": "2026-12-03T04:47:22+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Arbeitnow",
@@ -282,7 +301,7 @@
    ],
    "id": "4c4bf8f35387",
    "first_seen": "2026-12-01T23:39:46+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -317,7 +336,7 @@
    ],
    "id": "2b09152b6037",
    "first_seen": "2026-11-30T16:43:59+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -335,7 +354,7 @@
    ],
    "id": "212d9b7cf924",
    "first_seen": "2026-11-30T16:43:59+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -370,7 +389,7 @@
    ],
    "id": "41be85fdbbb5",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -387,7 +406,7 @@
    ],
    "id": "de2a0dbc3dbd",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -405,7 +424,7 @@
    ],
    "id": "5e3e67b55011",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -458,7 +477,7 @@
    "id": "f0e2ed543bfb",
    "first_seen": "2026-11-27T14:51:27+00:00",
    "last_seen": "2026-12-03T04:47:22+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Arbeitnow",
@@ -491,7 +510,7 @@
    ],
    "id": "14bbc99c327b",
    "first_seen": "2026-11-27T14:51:27+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -508,7 +527,7 @@
    ],
    "id": "f8977a071c7b",
    "first_seen": "2026-11-27T14:51:27+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -526,7 +545,7 @@
    ],
    "id": "e45fdccaf9c9",
    "first_seen": "2026-11-26T14:54:23+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -544,7 +563,7 @@
    ],
    "id": "87c69fe8ecee",
    "first_seen": "2026-11-25T15:25:22+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -682,7 +701,7 @@
    ],
    "id": "0fae743fd97f",
    "first_seen": "2026-11-22T13:11:48+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -700,7 +719,7 @@
    ],
    "id": "f413bc31a2e3",
    "first_seen": "2026-11-22T13:11:48+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -823,7 +842,25 @@
    ],
    "id": "3484d03a6d1a",
    "first_seen": "2026-11-19T14:15:01+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
+   "active": true
+  },
+  {
+   "source": "Himalayas",
+   "company": "OnHires",
+   "title": "QA Engineer (Manual, Mobile)",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+   "remote": true,
+   "url": "https://himalayas.app/companies/onhires/jobs/qa-engineer-manual-mobile?utm_source=api",
+   "posted": "2026-12-02T19:30:18+00:00",
+   "description": "Full-time | B2B Contract Salary: up to $2500/month Remote — Ukraine, Europe 🔹 For candidates based in Europe, knowledge of Ukrainian is a must-have Languages: Ukrainian — Native (mandatory) | English — Upper-Intermediate+ Our client is looking for a Manual QA Engineer to join their product team and ensure the quality and reliability of web and mobile applications, with a strong focus on mobile app testing. This is a pure manual QA role - no automation is required. Role Overvie w The QA Engineer will be responsible for hands-on manual testing across the product lifecycle. The role involves clos",
+   "tags": [
+    "manual",
+    "remote Европа"
+   ],
+   "id": "05ba65ff8e38",
+   "first_seen": "2026-11-18T17:48:52+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -841,7 +878,7 @@
    ],
    "id": "2066fb894318",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -858,7 +895,7 @@
    ],
    "id": "33154f452023",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -875,7 +912,7 @@
    ],
    "id": "84f46e52c30f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -892,7 +929,7 @@
    ],
    "id": "b69e6074024f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -910,7 +947,7 @@
    ],
    "id": "036a4ac6b93d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -928,7 +965,7 @@
    ],
    "id": "fba86c3a5b3d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -946,7 +983,7 @@
    ],
    "id": "dd46082cfc6e",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -963,7 +1000,7 @@
    ],
    "id": "02af12e02f48",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -981,7 +1018,7 @@
    ],
    "id": "94530b80c3d1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -999,7 +1036,7 @@
    ],
    "id": "38b56d448bb6",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1017,7 +1054,7 @@
    ],
    "id": "0ea81387b171",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1035,7 +1072,7 @@
    ],
    "id": "1ed9ff3148c1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1053,7 +1090,7 @@
    ],
    "id": "8fe0896ee525",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1071,7 +1108,7 @@
    ],
    "id": "c986040e711b",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1089,7 +1126,7 @@
    ],
    "id": "d66c8899020d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1106,7 +1143,7 @@
    ],
    "id": "6a94471d7988",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1141,7 +1178,7 @@
    ],
    "id": "7c18cf1f037d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1158,7 +1195,7 @@
    ],
    "id": "fed2ff1b17c2",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1176,7 +1213,7 @@
    ],
    "id": "6dda9534cabe",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1193,7 +1230,7 @@
    ],
    "id": "61f9b6187c03",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1211,7 +1248,7 @@
    ],
    "id": "8c37ce364361",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1228,7 +1265,7 @@
    ],
    "id": "80e5b90f434a",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1246,7 +1283,7 @@
    ],
    "id": "e894529adcb1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1263,7 +1300,7 @@
    ],
    "id": "9bb0d9736e48",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1281,7 +1318,7 @@
    ],
    "id": "fea6ff3d2d75",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1316,7 +1353,7 @@
    ],
    "id": "d675af6e959e",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1333,7 +1370,7 @@
    ],
    "id": "b5d28edf8e65",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1368,7 +1405,7 @@
    ],
    "id": "5ea0d33fe3ef",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1386,7 +1423,7 @@
    ],
    "id": "28f730565731",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1404,7 +1441,7 @@
    ],
    "id": "ac0f20f57814",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1421,7 +1458,7 @@
    ],
    "id": "a831c5e3a207",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1438,7 +1475,7 @@
    ],
    "id": "0eb78c355a36",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1475,24 +1512,6 @@
    "id": "99218e027f57",
    "first_seen": "2026-11-18T17:48:52+00:00",
    "last_seen": "2026-12-03T04:47:22+00:00",
-   "active": true
-  },
-  {
-   "source": "Himalayas",
-   "company": "OnHires",
-   "title": "QA Engineer (Manual, Mobile)",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-   "remote": true,
-   "url": "https://himalayas.app/companies/onhires/jobs/qa-engineer-manual-mobile?utm_source=api",
-   "posted": "2026-11-01T13:18:45+00:00",
-   "description": "Full-time | B2B Contract Salary: up to $2500/month Remote — Ukraine, Europe 🔹 For candidates based in Europe, knowledge of Ukrainian is a must-have Languages: Ukrainian — Native (mandatory) | English — Upper-Intermediate+ Our client is looking for a Manual QA Engineer to join their product team and ensure the quality and reliability of web and mobile applications, with a strong focus on mobile app testing. This is a pure manual QA role - no automation is required. Role Overvie w The QA Engineer will be responsible for hands-on manual testing across the product lifecycle. The role involves clos",
-   "tags": [
-    "manual",
-    "remote Европа"
-   ],
-   "id": "05ba65ff8e38",
-   "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-11-30T16:43:59+00:00",
    "active": false
   },
   {
@@ -1683,7 +1702,7 @@
    ],
    "id": "8bc8e04db986",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1700,7 +1719,7 @@
    ],
    "id": "c6f8e4c47052",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
@@ -1768,7 +1787,7 @@
    ],
    "id": "28d1b4d6c247",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-03T04:47:22+00:00",
+   "last_seen": "2026-12-04T05:49:28+00:00",
    "active": true
   },
   {
