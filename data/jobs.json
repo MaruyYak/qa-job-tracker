@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:48:32+00:00",
- "count": 114,
+ "updated": "2026-12-08T16:28:40+00:00",
+ "count": 116,
  "sources": {
   "ashby:airwallex": 5,
   "ashby:ajax": 0,
@@ -87,7 +87,7 @@
   "greenhouse:gocardless": 0,
   "greenhouse:grafanalabs": 0,
   "greenhouse:gusto": 0,
-  "greenhouse:hellofresh": 26,
+  "greenhouse:hellofresh": 27,
   "greenhouse:intercom": 0,
   "greenhouse:jetbrains": 0,
   "greenhouse:lokalise": 0,
@@ -102,7 +102,7 @@
   "greenhouse:netlify": 0,
   "greenhouse:nix": 5,
   "greenhouse:nordeus": 0,
-  "greenhouse:okta": 15,
+  "greenhouse:okta": 14,
   "greenhouse:pandadoc": 0,
   "greenhouse:payoneer": 1,
   "greenhouse:raisin": 0,
@@ -110,12 +110,12 @@
   "greenhouse:remedy": 0,
   "greenhouse:riotgames": 1,
   "greenhouse:smartling": 0,
-  "greenhouse:solarisbank": 1,
+  "greenhouse:solarisbank": 0,
   "greenhouse:staffbase": 0,
   "greenhouse:stripe": 1,
   "greenhouse:sumup": 0,
   "greenhouse:tamara": 1,
-  "greenhouse:testlio": 13,
+  "greenhouse:testlio": 12,
   "greenhouse:tomorrow": 0,
   "greenhouse:tripadvisor": 0,
   "greenhouse:trivago": 0,
@@ -128,7 +128,7 @@
   "greenhouse:wise": 0,
   "greenhouse:wolt": 1,
   "greenhouse:wrike": 0,
-  "lever:ajax": 21,
+  "lever:ajax": 18,
   "lever:blablacar": 0,
   "lever:contentsquare": 0,
   "lever:dreamgames": 0,
@@ -147,7 +147,7 @@
   "smartrecruiters:deliveryhero": 2,
   "smartrecruiters:endava": 10,
   "smartrecruiters:entain": 0,
-  "smartrecruiters:evolution": 3,
+  "smartrecruiters:evolution": 2,
   "smartrecruiters:gameloft": 2,
   "smartrecruiters:keywordsstudios": 1,
   "smartrecruiters:omio": 0,
@@ -157,14 +157,48 @@
   "smartrecruiters:wise": 3,
   "smartrecruiters:yassir": 0,
   "arbeitnow": 1500,
-  "remotive": 14,
+  "remotive": 15,
   "remoteok": 100,
-  "himalayas": 227,
-  "jobicy": 121,
+  "himalayas": 229,
+  "jobicy": 123,
   "weworkremotely": 100,
   "telegram": 30
  },
  "jobs": [
+  {
+   "source": "Himalayas",
+   "company": "Global App Testing",
+   "title": "QA Tester: Test Real Apps, Flexible Hours",
+   "location": "Slovenia",
+   "remote": true,
+   "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-5552369642?utm_source=api",
+   "posted": "2026-12-08T07:12:26+00:00",
+   "description": "About Global App Testing Global App Testing delivers on-demand crowdtesting by combining automation with a global network of over 60,000 professional testers across 150+ countries. Leading brands rely on this approach for fast and accurate test results with an impact-first quality focus. What you will do Execute test cases on various applications and platforms Identify, log, and track bugs and software defects efficiently Verify fixes and report test results accurately Compensation USD 8–20 per hour Benefits Remote work Your first months at Global App Testing You will start testing real applic",
+   "tags": [
+    "remote Европа"
+   ],
+   "id": "ef1710a6fd2f",
+   "first_seen": "2026-12-08T16:28:40+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
+   "active": true
+  },
+  {
+   "source": "Himalayas",
+   "company": "Tester Work",
+   "title": "QA Testers wanted in Cyprus!",
+   "location": "Cyprus",
+   "remote": true,
+   "url": "https://himalayas.app/companies/tester-work/jobs/qa-testers-wanted-in-cyprus?utm_source=api",
+   "posted": "2026-12-07T22:17:14+00:00",
+   "description": "Tester Work provides access to exciting and rewarding project-based opportunities for freelancers. Learn new skills and earn money by testing world-class apps and websites. 🌎 For this specific project, we are looking for QA testers and tech enthusiasts in Cyprus! Having joined our community, you will then have regular access to a range of other projects, with unique requirements and workflows: Test Case Executions : Perform a set of flows using specific instructions and compare the results observed with the expected/intended results provided. Functional Exploratory Test Cases : Explore the app",
+   "tags": [
+    "remote Европа"
+   ],
+   "id": "50c3a6f31e19",
+   "first_seen": "2026-12-08T16:28:40+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
+   "active": true
+  },
   {
    "source": "Himalayas",
    "company": "Global App Testing",
@@ -180,7 +214,7 @@
    "id": "6e38d2218cb8",
    "first_seen": "2026-12-07T16:48:32+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Jobicy",
@@ -197,7 +231,7 @@
    ],
    "id": "a9b98119bab4",
    "first_seen": "2026-12-06T14:17:30+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -215,7 +249,7 @@
    ],
    "id": "58a826351b57",
    "first_seen": "2026-12-06T14:17:30+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -233,7 +267,7 @@
    "id": "f65a74909b73",
    "first_seen": "2026-12-06T14:17:30+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Arbeitnow",
@@ -250,7 +284,7 @@
    "id": "ebf8b9bef23e",
    "first_seen": "2026-12-05T14:08:29+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -267,7 +301,7 @@
    ],
    "id": "a7c4715f4d12",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -284,7 +318,7 @@
    ],
    "id": "ec7acc46028b",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -302,7 +336,7 @@
    ],
    "id": "57f1930ae612",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -389,7 +423,7 @@
    ],
    "id": "fcea6b4a6086",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -406,7 +440,7 @@
    ],
    "id": "ff9e997ac6a0",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -425,7 +459,7 @@
    ],
    "id": "be98959be9a6",
    "first_seen": "2026-12-04T05:49:28+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -442,7 +476,7 @@
    ],
    "id": "2541eb6f618e",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -459,7 +493,7 @@
    ],
    "id": "5505345f8201",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -580,7 +614,7 @@
    ],
    "id": "2b09152b6037",
    "first_seen": "2026-11-30T16:43:59+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -598,7 +632,7 @@
    ],
    "id": "212d9b7cf924",
    "first_seen": "2026-11-30T16:43:59+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -633,7 +667,7 @@
    ],
    "id": "41be85fdbbb5",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -650,7 +684,7 @@
    ],
    "id": "de2a0dbc3dbd",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -668,7 +702,7 @@
    ],
    "id": "5e3e67b55011",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -754,7 +788,7 @@
    ],
    "id": "14bbc99c327b",
    "first_seen": "2026-11-27T14:51:27+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -789,7 +823,7 @@
    ],
    "id": "e45fdccaf9c9",
    "first_seen": "2026-11-26T14:54:23+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -807,7 +841,7 @@
    ],
    "id": "87c69fe8ecee",
    "first_seen": "2026-11-25T15:25:22+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -945,7 +979,7 @@
    ],
    "id": "0fae743fd97f",
    "first_seen": "2026-11-22T13:11:48+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -964,7 +998,7 @@
    "id": "f413bc31a2e3",
    "first_seen": "2026-11-22T13:11:48+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1086,7 +1120,60 @@
    ],
    "id": "3484d03a6d1a",
    "first_seen": "2026-11-19T14:15:01+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
+   "active": true
+  },
+  {
+   "source": "Himalayas",
+   "company": "uvation",
+   "title": "QA- Test Engineer",
+   "location": "Poland",
+   "remote": true,
+   "url": "https://himalayas.app/companies/uvation/jobs/qa-test-engineer-5859239857?utm_source=api",
+   "posted": "2026-12-07T16:53:04+00:00",
+   "description": "Job Overview We are seeking an experienced Software QA & Testing Engineer to join our dynamic team. In this role, you will play a crucial part in ensuring the delivery of high-quality software through robust manual and automated testing processes, as well as adopting modern testing tools including Artificial Intelligence (AI) for enhanced efficiency and accuracy. You will lead the testing efforts to identify and resolve issues, optimize performance, ensure cross-browser compatibility, and verify the scalability and resiliency of software capabilities under load. As part of our commitment to in",
+   "tags": [
+    "manual в описании",
+    "remote Европа"
+   ],
+   "id": "7c18cf1f037d",
+   "first_seen": "2026-11-18T17:48:52+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
+   "active": true
+  },
+  {
+   "source": "Himalayas",
+   "company": "CoverGo",
+   "title": "Senior Software QA Engineer (Manual Testing)",
+   "location": "Azerbaijan",
+   "remote": true,
+   "url": "https://himalayas.app/companies/covergo/jobs/senior-software-qa-engineer-manual-testing-2271459071?utm_source=api",
+   "posted": "2026-12-07T16:49:17+00:00",
+   "description": "Top 3 Reasons To Join Us 100% Remote International Environment Working on the latest tech for the Insurtech Market Leader About Us At CoverGo , our mission is to empower all insurance companies to make insurance 100% digital and accessible to everyone. We are a leading global no-code insurance platform for health, life, and P&C We’re the winner of the Insurtech of the Year in all of Asia and other awards globally We work with insurance enterprise clients such as AXA, Bupa, MSIG, Dai-ichi, Bank of China Group Insurance, and many more We're an international, diverse team of over 120 people with ",
+   "tags": [
+    "manual",
+    "remote Европа"
+   ],
+   "id": "8c37ce364361",
+   "first_seen": "2026-11-18T17:48:52+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
+   "active": true
+  },
+  {
+   "source": "Himalayas",
+   "company": "Bikeleasing-Service",
+   "title": "Senior QA Engineer (gn)",
+   "location": "Germany",
+   "remote": true,
+   "url": "https://himalayas.app/companies/bikeleasing-service/jobs/senior-qa-engineer-gn?utm_source=api",
+   "posted": "2026-12-07T16:49:04+00:00",
+   "description": "deine aufgaben Die Bikeleasing-Gruppe hat sich zu einer führenden Unternehmensgruppe für Arbeitgeber-Benefits und Mobilitätslösungen entwickelt. Sie umfasst fünf spezialisierte Unternehmen, darunter Multi-Benefit-Anbieter, Leasing- und Versicherungsdienstleister sowie Händler für refurbished Bikes. Mit unserem anhaltenden profitablen Wachstum und unserer Expansion befinden wir uns auf einer spannenden technischen Transformationsreise. Dafür suchen wir Dich als Senior QA Engineer (gn) der/die unser Technologie-Ökosystem aktiv mitgestaltet und vorantreibt. Wir arbeiten nach Clean Code & Architec",
+   "tags": [
+    "remote Европа"
+   ],
+   "id": "80e5b90f434a",
+   "first_seen": "2026-11-18T17:48:52+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1104,7 +1191,7 @@
    ],
    "id": "dd46082cfc6e",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1122,7 +1209,7 @@
    ],
    "id": "05ba65ff8e38",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1141,7 +1228,7 @@
    "id": "2066fb894318",
    "first_seen": "2026-11-18T17:48:52+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1157,7 +1244,7 @@
    ],
    "id": "33154f452023",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1174,7 +1261,7 @@
    ],
    "id": "84f46e52c30f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1191,7 +1278,7 @@
    ],
    "id": "b69e6074024f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1209,7 +1296,7 @@
    ],
    "id": "036a4ac6b93d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1227,7 +1314,7 @@
    ],
    "id": "fba86c3a5b3d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1245,7 +1332,7 @@
    "id": "02af12e02f48",
    "first_seen": "2026-11-18T17:48:52+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1262,7 +1349,7 @@
    ],
    "id": "94530b80c3d1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1280,7 +1367,7 @@
    ],
    "id": "38b56d448bb6",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1298,7 +1385,7 @@
    ],
    "id": "0ea81387b171",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1316,7 +1403,7 @@
    ],
    "id": "1ed9ff3148c1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1334,7 +1421,7 @@
    ],
    "id": "8fe0896ee525",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1352,7 +1439,7 @@
    ],
    "id": "c986040e711b",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1370,7 +1457,7 @@
    ],
    "id": "d66c8899020d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1387,7 +1474,7 @@
    ],
    "id": "6a94471d7988",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1409,24 +1496,6 @@
   },
   {
    "source": "Himalayas",
-   "company": "uvation",
-   "title": "QA- Test Engineer",
-   "location": "Poland",
-   "remote": true,
-   "url": "https://himalayas.app/companies/uvation/jobs/qa-test-engineer-5859239857?utm_source=api",
-   "posted": "2026-11-19T18:11:42+00:00",
-   "description": "Job Overview We are seeking an experienced Software QA & Testing Engineer to join our dynamic team. In this role, you will play a crucial part in ensuring the delivery of high-quality software through robust manual and automated testing processes, as well as adopting modern testing tools including Artificial Intelligence (AI) for enhanced efficiency and accuracy. You will lead the testing efforts to identify and resolve issues, optimize performance, ensure cross-browser compatibility, and verify the scalability and resiliency of software capabilities under load. As part of our commitment to in",
-   "tags": [
-    "manual в описании",
-    "remote Европа"
-   ],
-   "id": "7c18cf1f037d",
-   "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-06T14:17:30+00:00",
-   "active": false
-  },
-  {
-   "source": "Himalayas",
    "company": "Tester Work",
    "title": "Looking for QA Testers in Czechia",
    "location": "Czechia",
@@ -1439,7 +1508,7 @@
    ],
    "id": "fed2ff1b17c2",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1457,7 +1526,7 @@
    ],
    "id": "6dda9534cabe",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1474,43 +1543,8 @@
    ],
    "id": "61f9b6187c03",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
-  },
-  {
-   "source": "Himalayas",
-   "company": "CoverGo",
-   "title": "Senior Software QA Engineer (Manual Testing)",
-   "location": "Azerbaijan",
-   "remote": true,
-   "url": "https://himalayas.app/companies/covergo/jobs/senior-software-qa-engineer-manual-testing-2271459071?utm_source=api",
-   "posted": "2026-11-19T17:42:38+00:00",
-   "description": "Top 3 Reasons To Join Us 100% Remote International Environment Working on the latest tech for the Insurtech Market Leader About Us At CoverGo , our mission is to empower all insurance companies to make insurance 100% digital and accessible to everyone. We are a leading global no-code insurance platform for health, life, and P&C We’re the winner of the Insurtech of the Year in all of Asia and other awards globally We work with insurance enterprise clients such as AXA, Bupa, MSIG, Dai-ichi, Bank of China Group Insurance, and many more We're an international, diverse team of over 120 people with ",
-   "tags": [
-    "manual",
-    "remote Европа"
-   ],
-   "id": "8c37ce364361",
-   "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-06T14:17:30+00:00",
-   "active": false
-  },
-  {
-   "source": "Himalayas",
-   "company": "Bikeleasing-Service",
-   "title": "Senior QA Engineer (gn)",
-   "location": "Germany",
-   "remote": true,
-   "url": "https://himalayas.app/companies/bikeleasing-service/jobs/senior-qa-engineer-gn?utm_source=api",
-   "posted": "2026-11-19T17:38:50+00:00",
-   "description": "deine aufgaben Die Bikeleasing-Gruppe hat sich zu einer führenden Unternehmensgruppe für Arbeitgeber-Benefits und Mobilitätslösungen entwickelt. Sie umfasst fünf spezialisierte Unternehmen, darunter Multi-Benefit-Anbieter, Leasing- und Versicherungsdienstleister sowie Händler für refurbished Bikes. Mit unserem anhaltenden profitablen Wachstum und unserer Expansion befinden wir uns auf einer spannenden technischen Transformationsreise. Dafür suchen wir Dich als Senior QA Engineer (gn) der/die unser Technologie-Ökosystem aktiv mitgestaltet und vorantreibt. Wir arbeiten nach Clean Code & Architec",
-   "tags": [
-    "remote Европа"
-   ],
-   "id": "80e5b90f434a",
-   "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-06T14:17:30+00:00",
-   "active": false
   },
   {
    "source": "Himalayas",
@@ -1527,7 +1561,7 @@
    ],
    "id": "e894529adcb1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1545,7 +1579,7 @@
    "id": "9bb0d9736e48",
    "first_seen": "2026-11-18T17:48:52+00:00",
    "last_seen": "2026-12-07T16:48:32+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1562,7 +1596,7 @@
    ],
    "id": "fea6ff3d2d75",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1597,7 +1631,7 @@
    ],
    "id": "d675af6e959e",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1614,7 +1648,7 @@
    ],
    "id": "b5d28edf8e65",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1649,7 +1683,7 @@
    ],
    "id": "5ea0d33fe3ef",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1667,7 +1701,7 @@
    ],
    "id": "28f730565731",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1685,7 +1719,7 @@
    ],
    "id": "ac0f20f57814",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1702,7 +1736,7 @@
    ],
    "id": "a831c5e3a207",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1946,7 +1980,7 @@
    ],
    "id": "8bc8e04db986",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -1963,7 +1997,7 @@
    ],
    "id": "c6f8e4c47052",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
@@ -2031,7 +2065,7 @@
    ],
    "id": "28d1b4d6c247",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-07T16:48:32+00:00",
+   "last_seen": "2026-12-08T16:28:40+00:00",
    "active": true
   },
   {
