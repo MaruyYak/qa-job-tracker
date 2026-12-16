@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T00:59:16+00:00",
- "count": 134,
+ "updated": "2026-12-16T15:53:24+00:00",
+ "count": 135,
  "sources": {
   "ashby:airwallex": 4,
   "ashby:ajax": 0,
@@ -87,7 +87,7 @@
   "greenhouse:gocardless": 0,
   "greenhouse:grafanalabs": 0,
   "greenhouse:gusto": 0,
-  "greenhouse:hellofresh": 25,
+  "greenhouse:hellofresh": 24,
   "greenhouse:intercom": 0,
   "greenhouse:jetbrains": 0,
   "greenhouse:lokalise": 0,
@@ -148,23 +148,40 @@
   "smartrecruiters:endava": 3,
   "smartrecruiters:entain": 0,
   "smartrecruiters:evolution": 2,
-  "smartrecruiters:gameloft": 2,
+  "smartrecruiters:gameloft": 1,
   "smartrecruiters:keywordsstudios": 1,
   "smartrecruiters:omio": 0,
   "smartrecruiters:picnic": 0,
-  "smartrecruiters:playtech": 5,
+  "smartrecruiters:playtech": 6,
   "smartrecruiters:tbcbank": 0,
   "smartrecruiters:wise": 3,
   "smartrecruiters:yassir": 0,
   "arbeitnow": 1500,
-  "remotive": 11,
+  "remotive": 12,
   "remoteok": 100,
   "himalayas": 222,
-  "jobicy": 102,
+  "jobicy": 100,
   "weworkremotely": 100,
   "telegram": 33
  },
  "jobs": [
+  {
+   "source": "Arbeitnow",
+   "company": "B-works",
+   "title": "Freelance QA Engineer, Drupal and Accessibility (m/f/d), part-time, remote",
+   "location": "Berlin",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+   "posted": "2026-12-16T14:17:30+00:00",
+   "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead an",
+   "tags": [
+    "remote Европа"
+   ],
+   "id": "4891d6137417",
+   "first_seen": "2026-12-16T15:53:24+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
+   "active": true
+  },
   {
    "source": "Himalayas",
    "company": "5Blue Software",
@@ -180,7 +197,7 @@
    ],
    "id": "d5b97056c685",
    "first_seen": "2026-12-16T00:59:16+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -215,7 +232,7 @@
    ],
    "id": "8fa39272a188",
    "first_seen": "2026-12-14T22:13:25+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -249,7 +266,7 @@
    ],
    "id": "1c30889ed7f0",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -266,7 +283,7 @@
    ],
    "id": "366611cc1c36",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -284,7 +301,7 @@
    ],
    "id": "bc75a448e5f0",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -301,7 +318,7 @@
    ],
    "id": "f17478dedb86",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -318,7 +335,7 @@
    ],
    "id": "6166409aab33",
    "first_seen": "2026-12-11T21:51:19+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -337,7 +354,7 @@
    ],
    "id": "0a7e6ab8f34b",
    "first_seen": "2026-12-11T21:51:19+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -354,7 +371,7 @@
    ],
    "id": "f7b05a2cef3a",
    "first_seen": "2026-12-11T21:51:19+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -371,7 +388,7 @@
    ],
    "id": "254e8c073ab4",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -389,7 +406,7 @@
    ],
    "id": "50d5003714ec",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -406,7 +423,7 @@
    ],
    "id": "8534b9377ee0",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -423,7 +440,7 @@
    ],
    "id": "0dd33017d3ce",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -457,7 +474,7 @@
    ],
    "id": "395ce67f8ef1",
    "first_seen": "2026-12-09T18:46:46+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -491,7 +508,7 @@
    ],
    "id": "ef1710a6fd2f",
    "first_seen": "2026-12-08T16:28:40+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -508,7 +525,7 @@
    ],
    "id": "50c3a6f31e19",
    "first_seen": "2026-12-08T16:28:40+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -613,7 +630,7 @@
    ],
    "id": "a7c4715f4d12",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -630,7 +647,7 @@
    ],
    "id": "ec7acc46028b",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -648,7 +665,7 @@
    ],
    "id": "57f1930ae612",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -735,7 +752,7 @@
    ],
    "id": "fcea6b4a6086",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -752,7 +769,7 @@
    ],
    "id": "ff9e997ac6a0",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -788,7 +805,7 @@
    ],
    "id": "2541eb6f618e",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -805,7 +822,7 @@
    ],
    "id": "5505345f8201",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -944,7 +961,7 @@
    ],
    "id": "212d9b7cf924",
    "first_seen": "2026-11-30T16:43:59+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -979,7 +996,7 @@
    ],
    "id": "41be85fdbbb5",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -996,7 +1013,7 @@
    ],
    "id": "de2a0dbc3dbd",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1014,7 +1031,7 @@
    ],
    "id": "5e3e67b55011",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1100,7 +1117,7 @@
    ],
    "id": "14bbc99c327b",
    "first_seen": "2026-11-27T14:51:27+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1135,7 +1152,7 @@
    ],
    "id": "e45fdccaf9c9",
    "first_seen": "2026-11-26T14:54:23+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1153,7 +1170,7 @@
    ],
    "id": "87c69fe8ecee",
    "first_seen": "2026-11-25T15:25:22+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1309,7 +1326,7 @@
    ],
    "id": "f413bc31a2e3",
    "first_seen": "2026-11-22T13:11:48+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1432,7 +1449,7 @@
    ],
    "id": "3484d03a6d1a",
    "first_seen": "2026-11-19T14:15:01+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1450,7 +1467,7 @@
    ],
    "id": "e894529adcb1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1468,7 +1485,7 @@
    ],
    "id": "7c18cf1f037d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1486,7 +1503,7 @@
    ],
    "id": "8c37ce364361",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1521,7 +1538,7 @@
    ],
    "id": "dd46082cfc6e",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1539,7 +1556,7 @@
    ],
    "id": "05ba65ff8e38",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1574,7 +1591,7 @@
    ],
    "id": "33154f452023",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1591,7 +1608,7 @@
    ],
    "id": "84f46e52c30f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1608,7 +1625,7 @@
    ],
    "id": "b69e6074024f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1626,7 +1643,7 @@
    ],
    "id": "036a4ac6b93d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1644,7 +1661,7 @@
    ],
    "id": "fba86c3a5b3d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1804,7 +1821,7 @@
    ],
    "id": "6a94471d7988",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1838,7 +1855,7 @@
    ],
    "id": "fed2ff1b17c2",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1856,7 +1873,7 @@
    ],
    "id": "6dda9534cabe",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1873,7 +1890,7 @@
    ],
    "id": "61f9b6187c03",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1908,7 +1925,7 @@
    ],
    "id": "fea6ff3d2d75",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1960,7 +1977,7 @@
    ],
    "id": "b5d28edf8e65",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -1995,7 +2012,7 @@
    ],
    "id": "5ea0d33fe3ef",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -2013,7 +2030,7 @@
    ],
    "id": "28f730565731",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -2031,7 +2048,7 @@
    ],
    "id": "ac0f20f57814",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -2048,7 +2065,7 @@
    ],
    "id": "a831c5e3a207",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -2292,7 +2309,7 @@
    ],
    "id": "8bc8e04db986",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -2309,7 +2326,7 @@
    ],
    "id": "c6f8e4c47052",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
@@ -2377,7 +2394,7 @@
    ],
    "id": "28d1b4d6c247",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-16T00:59:16+00:00",
+   "last_seen": "2026-12-16T15:53:24+00:00",
    "active": true
   },
   {
