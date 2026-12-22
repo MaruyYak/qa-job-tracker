@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:49:21+00:00",
+ "updated": "2026-12-22T12:30:51+00:00",
  "count": 144,
  "sources": {
   "ashby:airwallex": 4,
@@ -71,7 +71,7 @@
   "greenhouse:careem": 1,
   "greenhouse:catawiki": 0,
   "greenhouse:celonis": 0,
-  "greenhouse:cloudflare": 3,
+  "greenhouse:cloudflare": 2,
   "greenhouse:contentful": 0,
   "greenhouse:datadog": 0,
   "greenhouse:dataiku": 0,
@@ -87,7 +87,7 @@
   "greenhouse:gocardless": 0,
   "greenhouse:grafanalabs": 0,
   "greenhouse:gusto": 0,
-  "greenhouse:hellofresh": 24,
+  "greenhouse:hellofresh": 25,
   "greenhouse:intercom": 0,
   "greenhouse:jetbrains": 0,
   "greenhouse:lokalise": 0,
@@ -100,7 +100,7 @@
   "greenhouse:n26": 0,
   "greenhouse:nebius": 1,
   "greenhouse:netlify": 0,
-  "greenhouse:nix": 2,
+  "greenhouse:nix": 3,
   "greenhouse:nordeus": 0,
   "greenhouse:okta": 13,
   "greenhouse:pandadoc": 0,
@@ -128,7 +128,7 @@
   "greenhouse:wise": 0,
   "greenhouse:wolt": 0,
   "greenhouse:wrike": 0,
-  "lever:ajax": 17,
+  "lever:ajax": 16,
   "lever:blablacar": 0,
   "lever:contentsquare": 0,
   "lever:dreamgames": 0,
@@ -159,10 +159,10 @@
   "arbeitnow": 1500,
   "remotive": 13,
   "remoteok": 99,
-  "himalayas": 225,
-  "jobicy": 94,
+  "himalayas": 223,
+  "jobicy": 115,
   "weworkremotely": 100,
-  "telegram": 31
+  "telegram": 34
  },
  "jobs": [
   {
@@ -196,7 +196,7 @@
    ],
    "id": "69f8a1b52343",
    "first_seen": "2026-12-20T10:41:20+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -214,7 +214,7 @@
    "id": "626ccfeaf635",
    "first_seen": "2026-12-19T10:34:51+00:00",
    "last_seen": "2026-12-21T12:49:21+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Jobicy",
@@ -230,7 +230,7 @@
    ],
    "id": "67202f68e911",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -247,7 +247,7 @@
    ],
    "id": "4521bf20dce8",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -264,7 +264,7 @@
    ],
    "id": "0c4666b79936",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -281,7 +281,7 @@
    ],
    "id": "c00c7eb573b7",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -298,7 +298,7 @@
    ],
    "id": "93aa00916e09",
    "first_seen": "2026-12-18T11:04:34+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -315,7 +315,7 @@
    ],
    "id": "8d7ea17437a1",
    "first_seen": "2026-12-17T11:31:26+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -350,7 +350,7 @@
    ],
    "id": "d5b97056c685",
    "first_seen": "2026-12-16T00:59:16+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -436,7 +436,7 @@
    ],
    "id": "366611cc1c36",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -454,7 +454,7 @@
    ],
    "id": "bc75a448e5f0",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -471,7 +471,7 @@
    ],
    "id": "f17478dedb86",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -489,7 +489,7 @@
    "id": "6166409aab33",
    "first_seen": "2026-12-11T21:51:19+00:00",
    "last_seen": "2026-12-21T12:49:21+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -507,7 +507,7 @@
    ],
    "id": "0a7e6ab8f34b",
    "first_seen": "2026-12-11T21:51:19+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -541,7 +541,7 @@
    ],
    "id": "254e8c073ab4",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -559,7 +559,7 @@
    ],
    "id": "50d5003714ec",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -576,7 +576,7 @@
    ],
    "id": "8534b9377ee0",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -593,7 +593,7 @@
    ],
    "id": "0dd33017d3ce",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -627,7 +627,7 @@
    ],
    "id": "395ce67f8ef1",
    "first_seen": "2026-12-09T18:46:46+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -661,7 +661,7 @@
    ],
    "id": "ef1710a6fd2f",
    "first_seen": "2026-12-08T16:28:40+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -678,7 +678,7 @@
    ],
    "id": "50c3a6f31e19",
    "first_seen": "2026-12-08T16:28:40+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -752,6 +752,23 @@
    "active": false
   },
   {
+   "source": "Himalayas",
+   "company": "Somnio Software",
+   "title": "Senior QA Engineer",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "remote": true,
+   "url": "https://himalayas.app/companies/somnio-software/jobs/senior-qa-engineer?utm_source=api",
+   "posted": "2026-12-21T19:31:45+00:00",
+   "description": "As a Senior QA Engineer at Somnio Software , you’ll make sure our products work well and also feel right for the people who use them. You’ll join a fast-moving product team on a complex platform with lots of workflows, and your main focus will be exploratory and user-centric testing rather than running test cases. Your role will be dynamic and impactful. You’ll dig deep into the product, think like a user and an admin, and give the team clear, actionable insights that directly shape the product experience. This is not a test automation role. We’re looking for someone with critical thinking, de",
+   "tags": [
+    "офис Грузия/Казахстан"
+   ],
+   "id": "ff9e997ac6a0",
+   "first_seen": "2026-12-05T14:08:29+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
+   "active": true
+  },
+  {
    "source": "Arbeitnow",
    "company": "SwissPeak Partners GmbH",
    "title": "Software Test Engineer",
@@ -783,7 +800,7 @@
    ],
    "id": "a7c4715f4d12",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -800,7 +817,7 @@
    ],
    "id": "ec7acc46028b",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -818,7 +835,7 @@
    ],
    "id": "57f1930ae612",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -905,24 +922,7 @@
    ],
    "id": "fcea6b4a6086",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
-   "active": true
-  },
-  {
-   "source": "Himalayas",
-   "company": "Somnio Software",
-   "title": "Senior QA Engineer",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-   "remote": true,
-   "url": "https://himalayas.app/companies/somnio-software/jobs/senior-qa-engineer?utm_source=api",
-   "posted": "2026-11-19T17:10:50+00:00",
-   "description": "As a Senior QA Engineer at Somnio Software , you’ll make sure our products work well and also feel right for the people who use them. You’ll join a fast-moving product team on a complex platform with lots of workflows, and your main focus will be exploratory and user-centric testing rather than running test cases. Your role will be dynamic and impactful. You’ll dig deep into the product, think like a user and an admin, and give the team clear, actionable insights that directly shape the product experience. This is not a test automation role. We’re looking for someone with critical thinking, de",
-   "tags": [
-    "офис Грузия/Казахстан"
-   ],
-   "id": "ff9e997ac6a0",
-   "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -975,7 +975,7 @@
    ],
    "id": "5505345f8201",
    "first_seen": "2026-12-03T04:47:22+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1149,7 +1149,7 @@
    ],
    "id": "41be85fdbbb5",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1166,7 +1166,7 @@
    ],
    "id": "de2a0dbc3dbd",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1184,7 +1184,7 @@
    ],
    "id": "5e3e67b55011",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1270,7 +1270,7 @@
    ],
    "id": "14bbc99c327b",
    "first_seen": "2026-11-27T14:51:27+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1306,7 +1306,7 @@
    "id": "e45fdccaf9c9",
    "first_seen": "2026-11-26T14:54:23+00:00",
    "last_seen": "2026-12-21T12:49:21+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1324,7 +1324,7 @@
    "id": "87c69fe8ecee",
    "first_seen": "2026-11-25T15:25:22+00:00",
    "last_seen": "2026-12-21T12:49:21+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "WeWorkRemotely",
@@ -1479,7 +1479,24 @@
    ],
    "id": "f413bc31a2e3",
    "first_seen": "2026-11-22T13:11:48+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
+   "active": true
+  },
+  {
+   "source": "Jobicy",
+   "company": "Welo Global",
+   "title": "Finnish Tech Linguistic Tester",
+   "location": "Anywhere",
+   "remote": true,
+   "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester",
+   "posted": "2026-12-22T02:36:42+00:00",
+   "description": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-country linguistic resources. Driving innovation in language services, Welocalize delivers high-quality training data transformation solutions for NLP-enabled machine learning by blending technology and human intelligence to collect, annotate, a",
+   "tags": [
+    "remote весь мир"
+   ],
+   "id": "c89fe67e9b72",
+   "first_seen": "2026-11-21T13:19:53+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1496,7 +1513,7 @@
    ],
    "id": "cff0df4e374b",
    "first_seen": "2026-11-21T13:19:53+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1515,23 +1532,6 @@
    "id": "4429ebcb1b55",
    "first_seen": "2026-11-21T13:19:53+00:00",
    "last_seen": "2026-11-21T13:19:53+00:00",
-   "active": false
-  },
-  {
-   "source": "Jobicy",
-   "company": "Welo Global",
-   "title": "Finnish Tech Linguistic Tester",
-   "location": "Anywhere",
-   "remote": true,
-   "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester",
-   "posted": "2026-11-21T03:05:34+00:00",
-   "description": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-country linguistic resources. Driving innovation in language services, Welocalize delivers high-quality training data transformation solutions for NLP-enabled machine learning by blending technology and human intelligence to collect, annotate, a",
-   "tags": [
-    "remote весь мир"
-   ],
-   "id": "c89fe67e9b72",
-   "first_seen": "2026-11-21T13:19:53+00:00",
-   "last_seen": "2026-11-27T14:51:27+00:00",
    "active": false
   },
   {
@@ -1567,7 +1567,7 @@
    ],
    "id": "422354f74017",
    "first_seen": "2026-11-20T13:55:37+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1602,7 +1602,7 @@
    ],
    "id": "3484d03a6d1a",
    "first_seen": "2026-11-19T14:15:01+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1619,7 +1619,7 @@
    ],
    "id": "80e5b90f434a",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1637,7 +1637,7 @@
    ],
    "id": "fea6ff3d2d75",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1655,7 +1655,7 @@
    ],
    "id": "e894529adcb1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1673,7 +1673,7 @@
    ],
    "id": "7c18cf1f037d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1727,7 +1727,7 @@
    ],
    "id": "05ba65ff8e38",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1762,7 +1762,7 @@
    ],
    "id": "33154f452023",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1779,7 +1779,7 @@
    ],
    "id": "84f46e52c30f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1796,7 +1796,7 @@
    ],
    "id": "b69e6074024f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1814,7 +1814,7 @@
    ],
    "id": "036a4ac6b93d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -1832,7 +1832,7 @@
    ],
    "id": "fba86c3a5b3d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2026,7 +2026,7 @@
    ],
    "id": "fed2ff1b17c2",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2044,7 +2044,7 @@
    ],
    "id": "6dda9534cabe",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2061,7 +2061,7 @@
    ],
    "id": "61f9b6187c03",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2130,7 +2130,7 @@
    ],
    "id": "b5d28edf8e65",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2165,7 +2165,7 @@
    ],
    "id": "5ea0d33fe3ef",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2183,7 +2183,7 @@
    ],
    "id": "28f730565731",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2201,7 +2201,7 @@
    ],
    "id": "ac0f20f57814",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2218,7 +2218,7 @@
    ],
    "id": "a831c5e3a207",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2462,7 +2462,7 @@
    ],
    "id": "8bc8e04db986",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2479,7 +2479,7 @@
    ],
    "id": "c6f8e4c47052",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2496,7 +2496,7 @@
    ],
    "id": "501105ac71d1",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
@@ -2547,7 +2547,7 @@
    ],
    "id": "28d1b4d6c247",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
+   "last_seen": "2026-12-22T12:30:51+00:00",
    "active": true
   },
   {
