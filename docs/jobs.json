@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T12:30:51+00:00",
- "count": 144,
+ "updated": "2026-12-23T12:06:32+00:00",
+ "count": 146,
  "sources": {
   "ashby:airwallex": 4,
   "ashby:ajax": 0,
@@ -66,7 +66,7 @@
   "greenhouse:bird": 0,
   "greenhouse:bitpanda": 0,
   "greenhouse:brex": 0,
-  "greenhouse:cabify": 0,
+  "greenhouse:cabify": 1,
   "greenhouse:canonical": 5,
   "greenhouse:careem": 1,
   "greenhouse:catawiki": 0,
@@ -86,8 +86,8 @@
   "greenhouse:gitlab": 1,
   "greenhouse:gocardless": 0,
   "greenhouse:grafanalabs": 0,
-  "greenhouse:gusto": 0,
-  "greenhouse:hellofresh": 25,
+  "greenhouse:gusto": 1,
+  "greenhouse:hellofresh": 26,
   "greenhouse:intercom": 0,
   "greenhouse:jetbrains": 0,
   "greenhouse:lokalise": 0,
@@ -100,7 +100,7 @@
   "greenhouse:n26": 0,
   "greenhouse:nebius": 1,
   "greenhouse:netlify": 0,
-  "greenhouse:nix": 3,
+  "greenhouse:nix": 4,
   "greenhouse:nordeus": 0,
   "greenhouse:okta": 13,
   "greenhouse:pandadoc": 0,
@@ -115,7 +115,7 @@
   "greenhouse:stripe": 1,
   "greenhouse:sumup": 0,
   "greenhouse:tamara": 2,
-  "greenhouse:testlio": 7,
+  "greenhouse:testlio": 8,
   "greenhouse:tomorrow": 0,
   "greenhouse:tripadvisor": 0,
   "greenhouse:trivago": 0,
@@ -157,14 +157,49 @@
   "smartrecruiters:wise": 3,
   "smartrecruiters:yassir": 0,
   "arbeitnow": 1500,
-  "remotive": 13,
-  "remoteok": 99,
-  "himalayas": 223,
-  "jobicy": 115,
+  "remotive": 12,
+  "remoteok": 100,
+  "himalayas": 224,
+  "jobicy": 122,
   "weworkremotely": 100,
-  "telegram": 34
+  "telegram": 32
  },
  "jobs": [
+  {
+   "source": "Arbeitnow",
+   "company": "SwissPeak Partners GmbH",
+   "title": "Software Test Engineer",
+   "location": "Remote job",
+   "remote": true,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+   "posted": "2026-12-23T06:31:34+00:00",
+   "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have An",
+   "tags": [
+    "remote весь мир"
+   ],
+   "id": "4b2e761e9011",
+   "first_seen": "2026-12-23T12:06:32+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
+   "active": true
+  },
+  {
+   "source": "Himalayas",
+   "company": "Paysend",
+   "title": "Middle Manual QA Engineer - Fintech",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+   "remote": true,
+   "url": "https://himalayas.app/companies/paysend/jobs/middle-manual-qa-engineer-fintech?utm_source=api",
+   "posted": "2026-12-22T22:43:46+00:00",
+   "description": "About The Role: At Paysend , our products handle millions of money movements across markets , where reliability and accuracy are critical. Behind every transaction is a complex set of systems and processes that need to work exactly as expected. We are looking for a QA Engineer to join our team and help ensure the quality and reliability of our web and mobile products. You will test real-world customer scenarios across multiple platforms and services, investigating issues across APIs, microservices, databases, and asynchronous processes to understand what happens at every step. We are looking f",
+   "tags": [
+    "manual",
+    "remote Европа"
+   ],
+   "id": "fa3b1e484c65",
+   "first_seen": "2026-12-23T12:06:32+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
+   "active": true
+  },
   {
    "source": "WeWorkRemotely",
    "company": "ClickHouse",
@@ -196,7 +231,7 @@
    ],
    "id": "69f8a1b52343",
    "first_seen": "2026-12-20T10:41:20+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -230,7 +265,7 @@
    ],
    "id": "67202f68e911",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -247,7 +282,7 @@
    ],
    "id": "4521bf20dce8",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -264,7 +299,7 @@
    ],
    "id": "0c4666b79936",
    "first_seen": "2026-12-19T10:34:51+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -282,7 +317,7 @@
    "id": "c00c7eb573b7",
    "first_seen": "2026-12-19T10:34:51+00:00",
    "last_seen": "2026-12-22T12:30:51+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -298,7 +333,7 @@
    ],
    "id": "93aa00916e09",
    "first_seen": "2026-12-18T11:04:34+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -315,7 +350,7 @@
    ],
    "id": "8d7ea17437a1",
    "first_seen": "2026-12-17T11:31:26+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -351,7 +386,7 @@
    "id": "d5b97056c685",
    "first_seen": "2026-12-16T00:59:16+00:00",
    "last_seen": "2026-12-22T12:30:51+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Arbeitnow",
@@ -436,7 +471,7 @@
    ],
    "id": "366611cc1c36",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -454,7 +489,7 @@
    ],
    "id": "bc75a448e5f0",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -471,7 +506,7 @@
    ],
    "id": "f17478dedb86",
    "first_seen": "2026-12-12T20:33:10+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -488,8 +523,8 @@
    ],
    "id": "6166409aab33",
    "first_seen": "2026-12-11T21:51:19+00:00",
-   "last_seen": "2026-12-21T12:49:21+00:00",
-   "active": false
+   "last_seen": "2026-12-23T12:06:32+00:00",
+   "active": true
   },
   {
    "source": "Himalayas",
@@ -507,7 +542,7 @@
    ],
    "id": "0a7e6ab8f34b",
    "first_seen": "2026-12-11T21:51:19+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -542,7 +577,7 @@
    "id": "254e8c073ab4",
    "first_seen": "2026-12-10T20:43:20+00:00",
    "last_seen": "2026-12-22T12:30:51+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -559,7 +594,7 @@
    ],
    "id": "50d5003714ec",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -576,7 +611,7 @@
    ],
    "id": "8534b9377ee0",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -593,7 +628,7 @@
    ],
    "id": "0dd33017d3ce",
    "first_seen": "2026-12-10T20:43:20+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -627,7 +662,7 @@
    ],
    "id": "395ce67f8ef1",
    "first_seen": "2026-12-09T18:46:46+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -661,7 +696,7 @@
    ],
    "id": "ef1710a6fd2f",
    "first_seen": "2026-12-08T16:28:40+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -678,7 +713,7 @@
    ],
    "id": "50c3a6f31e19",
    "first_seen": "2026-12-08T16:28:40+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -765,7 +800,7 @@
    ],
    "id": "ff9e997ac6a0",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -800,7 +835,7 @@
    ],
    "id": "a7c4715f4d12",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -817,7 +852,7 @@
    ],
    "id": "ec7acc46028b",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -835,7 +870,7 @@
    ],
    "id": "57f1930ae612",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -922,7 +957,7 @@
    ],
    "id": "fcea6b4a6086",
    "first_seen": "2026-12-05T14:08:29+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -976,7 +1011,7 @@
    "id": "5505345f8201",
    "first_seen": "2026-12-03T04:47:22+00:00",
    "last_seen": "2026-12-22T12:30:51+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1149,7 +1184,7 @@
    ],
    "id": "41be85fdbbb5",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1166,7 +1201,7 @@
    ],
    "id": "de2a0dbc3dbd",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1184,7 +1219,7 @@
    ],
    "id": "5e3e67b55011",
    "first_seen": "2026-11-28T13:59:57+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1270,7 +1305,7 @@
    ],
    "id": "14bbc99c327b",
    "first_seen": "2026-11-27T14:51:27+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1479,7 +1514,7 @@
    ],
    "id": "f413bc31a2e3",
    "first_seen": "2026-11-22T13:11:48+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1496,7 +1531,7 @@
    ],
    "id": "c89fe67e9b72",
    "first_seen": "2026-11-21T13:19:53+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1514,7 +1549,7 @@
    "id": "cff0df4e374b",
    "first_seen": "2026-11-21T13:19:53+00:00",
    "last_seen": "2026-12-22T12:30:51+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Himalayas",
@@ -1568,7 +1603,7 @@
    "id": "422354f74017",
    "first_seen": "2026-11-20T13:55:37+00:00",
    "last_seen": "2026-12-22T12:30:51+00:00",
-   "active": true
+   "active": false
   },
   {
    "source": "Arbeitnow",
@@ -1602,7 +1637,7 @@
    ],
    "id": "3484d03a6d1a",
    "first_seen": "2026-11-19T14:15:01+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1619,7 +1654,7 @@
    ],
    "id": "80e5b90f434a",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1637,7 +1672,7 @@
    ],
    "id": "fea6ff3d2d75",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1655,7 +1690,7 @@
    ],
    "id": "e894529adcb1",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1673,7 +1708,7 @@
    ],
    "id": "7c18cf1f037d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1727,7 +1762,7 @@
    ],
    "id": "05ba65ff8e38",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1762,7 +1797,7 @@
    ],
    "id": "33154f452023",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1779,7 +1814,7 @@
    ],
    "id": "84f46e52c30f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1796,7 +1831,7 @@
    ],
    "id": "b69e6074024f",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1814,7 +1849,7 @@
    ],
    "id": "036a4ac6b93d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -1832,7 +1867,7 @@
    ],
    "id": "fba86c3a5b3d",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2026,7 +2061,7 @@
    ],
    "id": "fed2ff1b17c2",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2044,7 +2079,7 @@
    ],
    "id": "6dda9534cabe",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2061,7 +2096,7 @@
    ],
    "id": "61f9b6187c03",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2130,7 +2165,7 @@
    ],
    "id": "b5d28edf8e65",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2165,7 +2200,7 @@
    ],
    "id": "5ea0d33fe3ef",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2183,7 +2218,7 @@
    ],
    "id": "28f730565731",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2201,7 +2236,7 @@
    ],
    "id": "ac0f20f57814",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2218,7 +2253,7 @@
    ],
    "id": "a831c5e3a207",
    "first_seen": "2026-11-18T17:48:52+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2462,7 +2497,7 @@
    ],
    "id": "8bc8e04db986",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2479,7 +2514,7 @@
    ],
    "id": "c6f8e4c47052",
    "first_seen": "2026-11-18T17:43:26+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2496,7 +2531,7 @@
    ],
    "id": "501105ac71d1",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
@@ -2547,7 +2582,7 @@
    ],
    "id": "28d1b4d6c247",
    "first_seen": "2026-11-18T17:38:18+00:00",
-   "last_seen": "2026-12-22T12:30:51+00:00",
+   "last_seen": "2026-12-23T12:06:32+00:00",
    "active": true
   },
   {
